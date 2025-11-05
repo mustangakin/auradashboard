@@ -1,0 +1,5 @@
+{
+  "name": "Aura Performance Dashboard",
+  "description": "A central monitoring hub for the AI voice agent, Aura. It provides an at-a-glance overview of performance with key metrics, charts, and a detailed call log.",
+  "requestFramePermissions": []
+}
